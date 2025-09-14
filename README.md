@@ -118,13 +118,3 @@ python pdftopng.py document.pdf -p 5
 # Launch GUI for interactive use
 python pdftopng.py --gui
 ```
-
-## Error Handling
-
-The tool includes comprehensive error handling for:
-
-- Missing PDF files
-- Invalid page ranges
-- Permission issues
-- Corrupted PDF files
-- Insufficient disk space
